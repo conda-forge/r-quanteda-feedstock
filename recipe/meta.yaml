@@ -3,7 +3,7 @@
 
 package:
   name: r-quanteda
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e12880392e72ee43b9f303114cdbbc86853ca6cc3d41c4bd30fd866812ac9c54
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
